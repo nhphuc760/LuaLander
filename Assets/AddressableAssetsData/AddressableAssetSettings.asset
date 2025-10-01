@@ -1,0 +1,112 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 468a46d0ae32c3544b7d98094e6448a9, type: 3}
+  m_Name: AddressableAssetSettings
+  m_EditorClassIdentifier: 
+  m_DefaultGroup: ab285a63515c4494198688b9582a87e8
+  m_currentHash:
+    serializedVersion: 2
+    Hash: 660d504ff9a0c89d28c7116b40b7a85d
+  m_OptimizeCatalogSize: 0
+  m_BuildRemoteCatalog: 0
+  m_BundleLocalCatalog: 0
+  m_CatalogRequestsTimeout: 0
+  m_DisableCatalogUpdateOnStart: 0
+  m_IgnoreUnsupportedFilesInBuild: 0
+  m_UniqueBundleIds: 0
+  m_NonRecursiveBuilding: 1
+  m_CCDEnabled: 0
+  m_maxConcurrentWebRequests: 3
+  m_ContiguousBundles: 1
+  m_StripUnityVersionFromBundleBuild: 0
+  m_DisableVisibleSubAssetRepresentations: 0
+  m_ShaderBundleNaming: 0
+  m_ShaderBundleCustomNaming: 
+  m_MonoScriptBundleNaming: 0
+  m_CheckForContentUpdateRestrictionsOption: 0
+  m_MonoScriptBundleCustomNaming: 
+  m_RemoteCatalogBuildPath:
+    m_Id: 
+  m_RemoteCatalogLoadPath:
+    m_Id: 
+  m_ContentStateBuildPathProfileVariableName: 
+  m_CustomContentStateBuildPath: 
+  m_ContentStateBuildPath: 
+  m_BuildAddressablesWithPlayerBuild: 0
+  m_overridePlayerVersion: '[UnityEditor.PlayerSettings.bundleVersion]'
+  m_GroupAssets:
+  - {fileID: 11400000, guid: e401c449a3fc6a540bf899b46407508b, type: 2}
+  - {fileID: 11400000, guid: c1a70764d31c8854cb63562b256e9bf8, type: 2}
+  - {fileID: 11400000, guid: a66104522067fb54d87012d5944df658, type: 2}
+  m_BuildSettings:
+    m_CompileScriptsInVirtualMode: 0
+    m_CleanupStreamingAssetsAfterBuilds: 1
+    m_LogResourceManagerExceptions: 1
+    m_BundleBuildPath: Temp/com.unity.addressables/AssetBundles
+  m_ProfileSettings:
+    m_Profiles:
+    - m_InheritedParent: 
+      m_Id: 006231f4d2fc02e4eb2e6a8bb3a4fb8b
+      m_ProfileName: Default
+      m_Values:
+      - m_Id: 2721f9e6af0256747a0f7dbe61c39bf5
+        m_Value: ServerData/[BuildTarget]
+      - m_Id: 4205068f1b85683468f8e66ae24c2dde
+        m_Value: '[UnityEditor.EditorUserBuildSettings.activeBuildTarget]'
+      - m_Id: 63794f354faea20479a5bd0b27b48b65
+        m_Value: '[UnityEngine.AddressableAssets.Addressables.BuildPath]/[BuildTarget]'
+      - m_Id: 6b71f72c95dbd6b4282da1d457b65bb0
+        m_Value: '{UnityEngine.AddressableAssets.Addressables.RuntimePath}/[BuildTarget]'
+      - m_Id: b79f982eb1817364989ca707fa675e78
+        m_Value: http://[PrivateIpAddress]:[HostingServicePort]
+    m_ProfileEntryNames:
+    - m_Id: 2721f9e6af0256747a0f7dbe61c39bf5
+      m_Name: Remote.BuildPath
+      m_InlineUsage: 0
+    - m_Id: 4205068f1b85683468f8e66ae24c2dde
+      m_Name: BuildTarget
+      m_InlineUsage: 0
+    - m_Id: 63794f354faea20479a5bd0b27b48b65
+      m_Name: Local.BuildPath
+      m_InlineUsage: 0
+    - m_Id: 6b71f72c95dbd6b4282da1d457b65bb0
+      m_Name: Local.LoadPath
+      m_InlineUsage: 0
+    - m_Id: b79f982eb1817364989ca707fa675e78
+      m_Name: Remote.LoadPath
+      m_InlineUsage: 0
+    m_ProfileVersion: 1
+  m_LabelTable:
+    m_LabelNames:
+    - default
+    - Level3
+    - Level2
+  m_SchemaTemplates: []
+  m_GroupTemplateObjects:
+  - {fileID: 11400000, guid: 5058b8b513d29a64eb63ac0c0049abd8, type: 2}
+  m_InitializationObjects: []
+  m_CertificateHandlerType:
+    m_AssemblyName: 
+    m_ClassName: 
+  m_ActivePlayerDataBuilderIndex: 3
+  m_DataBuilders:
+  - {fileID: 11400000, guid: 159512749de071a41904cd9d6882ee75, type: 2}
+  - {fileID: 11400000, guid: 59aa05c4c626a174ebcb1c4356492a3c, type: 2}
+  - {fileID: 11400000, guid: afa0cf85a6e606a4d9493039b5a8a71c, type: 2}
+  - {fileID: 11400000, guid: a3cd0bf5c152b824d8d53fe7e28f108e, type: 2}
+  m_ActiveProfileId: 006231f4d2fc02e4eb2e6a8bb3a4fb8b
+  m_HostingServicesManager:
+    m_HostingServiceInfos: []
+    m_Settings: {fileID: 11400000}
+    m_NextInstanceId: 0
+    m_RegisteredServiceTypeRefs: []
+    m_PingTimeoutInMilliseconds: 5000
